@@ -1,0 +1,23 @@
+Understanding the Basics of Next.js 13 
+-----------------------------------------
+Introduction & Setup ✅
+pages & routes ✅
+adding other components ✅
+Linking between pages ✅
+creating a layout component ✅
+adding styles with Tailwind CSS | CSS ✅
+custom 404 page ✅
+redirecting users ✅
+images & metadata ✅
+----------------------------------------
+Adding Data to the App
+----------------------------------------
+fetching data from an API ✅
+dynamic routes Part 1 ✅
+dynamic routes Part 2 ✅
+fetching a single item ✅
+----------------------------------------
+Deployment
+----------------------------------------
+deploying the App ✅
+
